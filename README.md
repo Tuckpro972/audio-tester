@@ -1,8 +1,13 @@
 # Audio Tester
 
-A simple Python tool that checks audio files for a sound pack and reports their specs.
+Python tools I built for making and checking voice / sound packs — generate the lines, then check every file before it ships.
 
 Built by Michael Tucker / TuckProDigital.
+
+## What's in here
+
+- **`tester.py` (root) — Audio Tester:** checks MP3 / WAV files you already have and reports their specs — duration, bitrate, sample rate, channels. See below.
+- **`tts-tester/` — TTS Tester:** generates voice lines with Bark and Piper, then checks each one for duration, silence and clipping. See `tts-tester/README.md`.
 
 ## What it does
 
